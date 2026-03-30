@@ -1,0 +1,166 @@
+:root {
+    --primary-color: #554bb9;
+    --primary-soft: #f0effc;
+    --secondary-color: #00d9c0;
+    --text-dark: #1a1a1a;
+    --text-muted: #6c757d;
+    --bg-light: #f8f9fa;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: var(--text-dark);
+}
+
+.text-primary-color { color: var(--primary-color) !important; }
+.bg-primary-color { background-color: var(--primary-color) !important; }
+
+/* Detail Page View */
+.detail-page-overlay {
+    background: white;
+    min-height: 100vh;
+    z-index: 2000;
+}
+
+/* Navbar Improvements */
+.navbar { padding: 0.8rem 0; }
+.nav-link { font-weight: 600; font-size: 0.95rem; }
+
+.btn-primary-custom {
+    background: var(--primary-color);
+    border: none;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 12px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.btn-primary-custom:hover {
+    background: #443ba0;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(85, 75, 185, 0.2);
+    color: white;
+}
+
+/* Hero Section */
+.hero-section { padding: 100px 0; background: radial-gradient(circle at top right, #f0f4ff 0%, #ffffff 100%); }
+
+/* Destination Cards */
+.destination-card {
+    position: relative;
+    border-radius: 24px;
+    overflow: hidden;
+    height: 380px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.destination-card img { width: 100%; height: 100%; object-fit: cover; transition: 0.6s ease; }
+.destination-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent, rgba(0,0,0,0.85));
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 30px;
+    color: white;
+}
+
+.destination-card:hover { transform: translateY(-10px); }
+
+/* Service Boxes */
+.service-box {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid #f0f0f0;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.service-box:hover { border-color: var(--primary-color); box-shadow: 0 15px 30px rgba(0,0,0,0.05); }
+.icon-box { font-size: 45px; color: var(--primary-color); margin-bottom: 25px; }
+
+/* Testimonials */
+.testimonial-card { background: white; padding: 40px; border-radius: 20px; box-shadow: 0 5px 20px rgba(0,0,0,0.02); }
+
+/* About Section Icon */
+.icon-sm { width: 30px; height: 30px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.8rem; }
+
+/* Success Process */
+.step-num { width: 60px; height: 60px; background: var(--primary-color); color: white; border-radius: 18px; display: flex; align-items: center; justify-content: center; font-weight: bold; margin: 0 auto 15px; }
+
+/* Footer */
+.footer-professional { background: #111; color: white; }
+.footer-links li { margin-bottom: 12px; }
+.footer-links a { color: rgba(255,255,255,0.6); text-decoration: none; transition: 0.3s; }
+.footer-links a:hover { color: var(--primary-color); padding-left: 5px; }
+.social-links a { font-size: 1.5rem; color: white; margin-right: 15px; transition: 0.3s; opacity: 0.7; }
+.social-links a:hover { opacity: 1; color: var(--primary-color); }
+
+/* WhatsApp Float */
+/* .whatsapp-float {
+    position: fixed;
+    width: 65px; height: 65px; bottom: 30px; right: 30px;
+    background-color: #25d366; color: #FFF; border-radius: 50px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 32px; z-index: 1000; text-decoration: none;
+} */
+
+/* Update these parts in your style.css */
+
+.whatsapp-float {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 40px;
+    right: 40px;
+    background-color: #25d366;
+    color: #FFF;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 30px;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+    z-index: 9999; /* Ensures it stays above the overlay */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+    color: white;
+}
+
+/* Ensure detail page doesn't hide scroll */
+.detail-page-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: white;
+    z-index: 2000;
+}
+
+/* Content spacing for new detailed sections */
+.content-section p {
+    line-height: 1.8;
+}
+
+.process-step-light {
+    padding: 20px;
+    transition: 0.3s;
+}
+
+.process-step-light:hover {
+    transform: translateY(-5px);
+}
+
+@media (max-width: 768px) {
+    .hero-section { text-align: center; padding: 60px 0; }
+    .display-4 { font-size: 2.5rem; }
+}
